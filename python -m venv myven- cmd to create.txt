@@ -1,0 +1,6 @@
+python -m venv myven-> cmd to create venv
+myvenv\Scripts\activate.bat-> to activate
+python -m pip freeze > requriments.txt-> to save libray name in txt
+python -m pip install -r requriments.txt->cmd to download all packages in another system if we switched to install all packages 
+to deactivate -> deactivate 
+for ml  related algorithm-> science kit learn => it is predefined package which holds the all the ml related algorithms package name(scikit-learn)
